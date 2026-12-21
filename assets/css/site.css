@@ -1374,3 +1374,28 @@ dialog { padding: 0; border: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+/* ---------- Privacy page ---------- */
+
+.legal { padding-bottom: clamp(72px, 10vw, 144px); }
+.legal-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 12px 48px;
+  padding-block: clamp(28px, 3.5vw, 44px);
+  border-top: 1px solid var(--rule);
+}
+.legal-item h2 { font-size: clamp(1.375rem, 2.2vw, 1.75rem); line-height: 1.2; letter-spacing: -0.025em; }
+.legal-body { max-width: 64ch; }
+.legal-body p:last-child { margin-bottom: 0; }
+.legal-body a { text-decoration-thickness: 1.5px; text-underline-offset: 4px; overflow-wrap: anywhere; }
+
+@media (max-width: 800px) {
+  .legal-item { grid-template-columns: 1fr; }
+}
+
+/* Privacy links in the footer and under the inquiry form */
+.footer-base a { display: inline-block; padding-block: 4px; color: var(--paper); text-underline-offset: 4px; }
+.footer-base .sep { margin-inline: 8px; }
+.form-privacy { grid-column: 1 / -1; margin: 0; }
+.form-privacy a { color: var(--ink); text-underline-offset: 4px; }
