@@ -32,7 +32,7 @@ These are drafts written from your portfolio. Edit them in `index.html`:
 - **Alt text and captions** on the portfolio pages. They were written from file names and small previews, so check that they describe each photo accurately.
 - **Case studies on the Film page** (Innovate & Inspire and Imhotep). The goals and "What we did" lists were written from the films themselves. If you have a real result, such as views, applications or turnout, it can be added as a "Results" row.
 - **"What happens next" beside the contact form.** It promises a reply within 1 business day and a custom quote for every project.
-- **Privacy page** (`privacy.html`). It assumes Google Analytics runs through your Google Tag Manager container. If you add other tags there, such as Google Ads or a Meta pixel, the "Analytics and cookies" section needs updating. It also promises to remove photos or films of anyone who asks.
+- **Privacy page** (`privacy.html`). It covers Google Analytics (through your Tag Manager container) and Google Ads. If you add other tags, such as a Meta pixel, the "Analytics, ads and cookies" section needs updating. It also promises to remove photos or films of anyone who asks.
 
 ## Films
 

@@ -215,6 +215,14 @@
       if (event.target.getAttribute("aria-invalid") === "true") check(event.target);
     });
 
+    // Google Ads "Contact" conversion. Runs only after an inquiry is accepted, and a
+    // tracking problem must never make a sent inquiry look like it failed.
+    var trackContact = function () {
+      try {
+        if (window.gtag) window.gtag("event", "conversion", { send_to: "AW-18604784012/7PykCLmP3NEdEIzzuadF" });
+      } catch (error) { /* tracking is optional */ }
+    };
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       formStatus.textContent = "";
@@ -249,6 +257,7 @@
           if (!response.ok) throw new Error("Request failed");
           form.reset();
           formStatus.textContent = "Inquiry sent. We'll reply within 1 business day.";
+          trackContact();
         })
         .catch(function () {
           formStatus.textContent = "Your inquiry didn't send. Check your connection and try again, or email " + contactEmail + ".";
